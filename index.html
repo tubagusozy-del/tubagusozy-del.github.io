@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="DarC Executive Advisory: independent advisory on business evaluation, financial modelling and corporate finance across energy, infrastructure, property, data centres and other sectors.">
+<title>DarC Executive Advisory</title>
+<link rel="icon" type="image/svg+xml" href="nav.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark}
+
+:root{--gold:linear-gradient(135deg,#864f25 0%,#d28448 16%,#f6bf96 32%,#ffead9 40%,#e79b61 50%,#b0662e 66%,#efb080 82%,#8f5529 100%);--g1:#c78553;--g2:#e6ad81;--line:rgba(199,133,83,.32);--noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:var(--noise);opacity:.05;z-index:50}
+img{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid #e6ad81;outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,44px)}
+.sample{font-size:13px;opacity:.7}
+.foil{background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 1px 0 rgba(0,0,0,.85)) drop-shadow(0 0 .5px rgba(255,211,177,.35))}
+.eyebrow{font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:var(--g1);font-weight:600}
+.rule{height:1px;border:0;margin:0;background:linear-gradient(90deg,transparent,#a36332 18%,#f2bb90 50%,#a36332 82%,transparent)}
+.orn{display:flex;align-items:center;gap:14px;justify-content:center;color:var(--g1);font-size:11px}
+.orn::before,.orn::after{content:"";height:1px;width:min(120px,22vw);background:linear-gradient(90deg,transparent,#c78553)}
+.orn::after{transform:scaleX(-1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;text-decoration:none;font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;transition:filter .2s,transform .2s}
+.btn-gold{background:var(--gold);color:#1a0f08;text-shadow:0 1px 0 rgba(255,219,191,.6);border:1px solid #6b3e1b;box-shadow:inset 0 1px 0 rgba(255,255,255,.65),inset 0 -2px 0 rgba(84,44,21,.45),0 1px 0 #000000,0 12px 26px -8px rgba(0,0,0,.75)}
+.btn-gold:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-line{color:var(--g2);border:1px solid rgba(199,133,83,.75);box-shadow:inset 0 0 0 3px rgba(0,0,0,.85),inset 0 0 0 4px rgba(199,133,83,.35)}
+.btn-line:hover{background:rgba(199,133,83,.08)}
+.plate{background:linear-gradient(160deg,#2f3134 0%,#232527 55%,#1d1e21 100%);border:1px solid var(--line);box-shadow:inset 0 1px 0 rgba(255,227,206,.07),inset 0 -1px 0 rgba(0,0,0,.6),0 22px 44px -18px rgba(0,0,0,.9)}
+.sheen{position:relative;overflow:hidden;border-radius:50%}
+.sheen::after{content:"";position:absolute;inset:-30%;background:linear-gradient(115deg,transparent 42%,rgba(255,224,200,.16) 50%,transparent 58%);transform:translateX(-90%);animation:sweep 8s ease-in-out infinite;pointer-events:none}
+@keyframes sweep{0%,55%{transform:translateX(-90%)}100%{transform:translateX(90%)}}
+.deboss-gold{background:var(--gold);color:#27150a}
+.deboss-gold h2,.deboss-gold a,.deboss-gold p{color:#361c0d;text-shadow:0 1px 0 rgba(255,211,177,.75),0 -1px 0 rgba(66,33,14,.35)}
+.tag{display:inline-block;padding:9px 14px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--line);color:#d8caba;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(0,0,0,.25));box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+
+
+body{background:#1c1c1e;color:#e7e0d8;font:17px/1.7 'Mulish',system-ui,sans-serif}
+h1,h2,h3{font-family:'Marcellus',Georgia,serif;font-weight:600;line-height:1.06;margin:0}
+nav{position:sticky;top:0;z-index:20;background:rgba(28,28,30,.9);backdrop-filter:blur(8px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{width:48px;height:48px;filter:drop-shadow(0 4px 10px rgba(0,0,0,.8))}
+.brand span{font-family:'Marcellus',serif;font-size:21px;letter-spacing:.08em}
+.brand small{display:block;font-family:'Mulish',sans-serif;font-size:10px;letter-spacing:.38em;color:var(--g1);text-transform:uppercase}
+.links{display:flex;gap:28px;flex-wrap:wrap}
+.links a{text-decoration:none;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#c3b8ab;padding:10px 0}
+.links a:hover{color:var(--g2)}
+.hero{background:radial-gradient(ellipse 70% 60% at 72% 45%,#35373b 0,#1e1f21 55%,#1c1c1e 100%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center;min-height:86vh;padding-block:72px}
+.hero h1{font-size:clamp(42px,6.2vw,76px);font-weight:500;margin:20px 0 0}
+.hero hr.rule{width:120px;margin:30px 0}
+.hero p{font-size:19px;color:#c2b8ad;max-width:33em;margin:0 0 36px}
+.acts{display:flex;gap:14px;flex-wrap:wrap}
+.crest{justify-self:center;width:min(440px,80vw);aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 1px rgba(199,133,83,.6),0 0 0 10px #1d1e21,0 0 0 11px rgba(199,133,83,.28),0 50px 100px -30px #000000,0 0 160px rgba(210,130,69,.14)}
+.crest img{width:100%;height:100%}
+section{padding:110px 0;position:relative}
+.head{text-align:center;max-width:720px;margin:0 auto 56px}
+.head h2{font-size:clamp(34px,4.4vw,54px);font-weight:500;margin:16px 0 14px}
+.head p{color:#aca398;margin:0}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}
+.grid>*{grid-column:span 2}.grid>:nth-child(n+4){grid-column:span 3}
+.card{padding:38px 34px 34px;position:relative}
+.card .n{font-family:'Marcellus',serif;font-size:30px;font-weight:600;display:inline-block;margin-bottom:14px}
+.card h3{font-size:26px;color:#eab790;margin-bottom:12px}
+.card p{margin:0;color:#b8afa4;font-size:16px}
+.card::before{content:"";position:absolute;top:0;left:34px;right:34px;height:1px;background:linear-gradient(90deg,transparent,rgba(242,187,144,.55),transparent)}
+.alt{background:linear-gradient(180deg,#202224,#1c1c1e)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
+.step{border-top:1px solid var(--line);padding-top:24px}
+.step b{font-family:'Marcellus',serif;font-size:56px;font-weight:500;line-height:1;display:inline-block}
+.step h3{font-size:25px;margin:12px 0 8px}.step p{margin:0;color:#aca398;font-size:16px}
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:start}
+.about h2{font-size:clamp(34px,4.2vw,50px);font-weight:500;margin:16px 0 22px}
+.about p{color:#c4baaf;margin:0 0 18px}
+.sectors{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.box{padding:40px}
+.box h3{font-size:28px;color:#eab790}
+.contact{padding:96px 0}
+.contact .wrap{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.contact h2{font-size:clamp(32px,4.4vw,52px);font-weight:600}
+.contact a{font-size:22px;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(54,28,13,.5)}
+footer{padding:44px 0;color:#87786d;font-size:13px;letter-spacing:.04em;text-align:center}
+footer img{width:44px;height:44px;margin:0 auto 14px;opacity:.9}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;min-height:0}.grid{grid-template-columns:1fr}.grid>*,.grid>:nth-child(n+4){grid-column:auto}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.about{grid-template-columns:1fr;gap:32px}.links{display:none}}
+
+</style><style>h1,h2,h3,.n,.step b,.brand span,.top b,.mast b,.bar b,.pipe b,.row .n,.flow b,.cols p:first-child::first-letter{font-weight:400}</style></head><body>
+
+<nav><div class="wrap"><a class="brand" href="#top"><img class="" src="nav.svg" alt="DarC seal" width="48" height="48"><span>DarC Executive Advisory<small>Strategy · Capital · Advisory</small></span></a>
+<div class="links"><a href="#services">Services</a><a href="#approach">Approach</a><a href="#about">About</a><a href="https://darcexecutive.gumroad.com">Models</a><a href="#contact">Contact</a></div></div><hr class="rule"></nav>
+<header class="hero" id="top"><div class="wrap">
+<div><div class="eyebrow">Boutique advisory across industries</div>
+<h1>Clear numbers for <span class="foil">business and capital</span> decisions</h1><hr class="rule">
+<p>Independent advisory on business evaluation, financial modelling and corporate finance for corporates and SMEs, across energy, infrastructure, property, data centres and other sectors, built on around 25 years of hands-on work in Indonesia and abroad.</p>
+<div class="acts"><a class="btn btn-gold" href="#contact">Discuss a mandate</a><a class="btn btn-line" href="https://darcexecutive.gumroad.com">View the models</a></div></div>
+<div class="crest sheen"><img class="" src="crest.svg" alt="DarC Executive Advisory lion crest" width="704" height="704"></div>
+</div></header>
+<hr class="rule">
+<section id="services"><div class="wrap"><div class="head"><div class="orn">◆</div><h2>What we do</h2><p>Five service lines, one working standard: every figure traced to a source and every model checked before it leaves the office.</p></div><div class="grid"><div class="card plate"><span class="n foil">I</span><h3>Financial modelling</h3><p>Investment-grade Excel models for upstream PSCs, refineries, power and infrastructure projects, built to one house standard with clear inputs, checks and a single dashboard. Ready-made models are on the DEA store.</p></div><div class="card plate"><span class="n foil">II</span><h3>Project and business evaluation</h3><p>Staged evaluation of a project, block or business, from brief and research to an independent review and a management report with one recommendation, its options and the risks behind it.</p></div><div class="card plate"><span class="n foil">III</span><h3>Upstream oil and gas and PSC economics</h3><p>Cost Recovery and Gross Split PSC cash flow, government take, NPV, IRR and breakeven, block screening and farm-in or farm-out economics for operators and investors.</p></div><div class="card plate"><span class="n foil">IV</span><h3>Capital raising and corporate finance</h3><p>Partner search, farm-out and joint venture structuring, project finance and an honest comparison of private and capital-market funding routes.</p></div><div class="card plate"><span class="n foil">V</span><h3>DarC Finance media</h3><p>Short explainers on energy, markets and personal finance on YouTube and TikTok (@darc.finance), Instagram (@darcinvestor) and X (@RomDarc).</p></div></div></div></section>
+<section class="alt" id="approach"><div class="wrap"><div class="head"><div class="orn">◆</div><h2>How an engagement runs</h2><p>Each piece of work follows the same four stages, so clients know what they will receive and when.</p></div><div class="steps"><div class="step"><b class="foil">01</b><h3>Brief</h3><p>Agree the question, the decision it supports and the data available.</p></div><div class="step"><b class="foil">02</b><h3>Research and model</h3><p>Build the evidence base and the financial model to the DEA standard.</p></div><div class="step"><b class="foil">03</b><h3>Independent review</h3><p>A separate review challenges the numbers and the logic before anything is final.</p></div><div class="step"><b class="foil">04</b><h3>Decision paper</h3><p>One recommendation, the options and trade-offs, and the risks with owners.</p></div></div></div></section>
+<section id="about"><div class="wrap about"><div><div class="eyebrow">The practice</div><h2>About DEA</h2><p>DarC Executive Advisory works on business development, mergers and acquisitions, financial modelling and corporate finance across upstream and downstream oil and gas, energy and power generation, vehicle rental, infrastructure, and SME and corporate business, drawing on around 25 years of practical experience in these sectors.</p><p>That experience includes acquisitions of oil and gas blocks in Indonesia and abroad and the development of refinery and storage terminal projects. DEA brings it to clients who need a clear, numbers-based view before they commit capital.</p></div><div class="box plate"><h3>Sectors covered</h3><div class="sectors"><span class="tag">Upstream oil and gas</span><span class="tag">Downstream and refining</span><span class="tag">Power and renewable energy</span><span class="tag">Data centres</span><span class="tag">Industrial estates and property</span><span class="tag">Fleet rental and leasing</span><span class="tag">SME and corporate business</span></div></div></div></section>
+<section class="contact deboss-gold" id="contact"><div class="wrap"><h2>Start with a short, private conversation</h2><a class="" href="mailto:advisory@darcpetrocapital.com">advisory@darcpetrocapital.com</a></div></section>
+<footer><div class="wrap"><img class="" src="nav.svg" alt="" width="48" height="48">© 2026 DarC Executive Advisory · www.darcpetrocapital.com · advisory@darcpetrocapital.com</div></footer>
+</body></html>

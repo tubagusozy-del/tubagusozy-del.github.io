@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 36 704 704" width="704" height="704">
+<defs>
+ <linearGradient id="gold" gradientUnits="userSpaceOnUse" x1="200" y1="170" x2="510" y2="610"><stop offset="0" stop-color="#6e3a18"/><stop offset=".14" stop-color="#b87333"/><stop offset=".3" stop-color="#e0a070"/><stop offset=".4" stop-color="#f8dcc4"/><stop offset=".5" stop-color="#e0a070"/><stop offset=".66" stop-color="#b87333"/><stop offset=".82" stop-color="#e0a070"/><stop offset="1" stop-color="#6e3a18"/></linearGradient>
+ <linearGradient id="ringGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0a070"/><stop offset=".3" stop-color="#6e3a18"/><stop offset=".55" stop-color="#f8dcc4"/><stop offset=".8" stop-color="#6e3a18"/><stop offset="1" stop-color="#b87333"/></linearGradient>
+ <radialGradient id="disc" cx="44%" cy="30%" r="80%"><stop offset="0" stop-color="#36373b"/><stop offset=".45" stop-color="#1d1e20"/><stop offset="1" stop-color="#0e0f10"/></radialGradient>
+ <radialGradient id="page" cx="50%" cy="45%" r="75%">
+  <stop offset="0" stop-color="#1a1a1c"/><stop offset="1" stop-color="#030303"/>
+ </radialGradient>
+ <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+  <stop offset="0" stop-color="#b87333" stop-opacity=".16"/><stop offset="1" stop-color="#b87333" stop-opacity="0"/>
+ </radialGradient>
+ <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".42" stop-color="#fff" stop-opacity="0"/>
+  <stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset=".62" stop-color="#fff" stop-opacity="0"/>
+ </linearGradient>
+ <clipPath id="clipDisc"><circle cx="352" cy="388" r="318"/></clipPath>
+ <filter id="emboss" x="-10%" y="-10%" width="120%" height="125%" color-interpolation-filters="sRGB">
+  <feGaussianBlur in="SourceAlpha" stdDeviation=".85" result="b"/>
+  <feSpecularLighting in="b" surfaceScale="2.6" specularConstant="1.05" specularExponent="32" lighting-color="#f8dcc4" result="spec">
+   <feDistantLight azimuth="235" elevation="48"/></feSpecularLighting>
+  <feComposite in="spec" in2="SourceAlpha" operator="in" result="specIn"/>
+  <feDiffuseLighting in="b" surfaceScale="2.6" diffuseConstant="1.22" lighting-color="#ffffff" result="diff">
+   <feDistantLight azimuth="235" elevation="55"/></feDiffuseLighting>
+  <feComposite in="diff" in2="SourceAlpha" operator="in" result="diffIn"/>
+  <feBlend in="SourceGraphic" in2="diffIn" mode="multiply" result="shaded"/>
+  <feComposite in="shaded" in2="specIn" operator="arithmetic" k1="0" k2="1" k3=".75" k4="0" result="lit"/>
+  <feComposite in="lit" in2="SourceAlpha" operator="in" result="obj"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="3.2" result="sb"/>
+  <feOffset in="sb" dx="1.6" dy="4" result="so"/>
+  <feFlood flood-color="#000" flood-opacity=".85"/><feComposite in2="so" operator="in" result="shadow"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="9" result="gb"/>
+  <feFlood flood-color="#b87333" flood-opacity=".22"/><feComposite in2="gb" operator="in" result="aura"/>
+  <feMerge><feMergeNode in="aura"/><feMergeNode in="shadow"/><feMergeNode in="obj"/></feMerge>
+ </filter>
+ <filter id="ringF" x="-5%" y="-5%" width="110%" height="110%">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="2" result="b"/><feOffset dy="2" result="o"/>
+  <feFlood flood-color="#000" flood-opacity=".8"/><feComposite in2="o" operator="in" result="s"/>
+  <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="g"/>
+  <feColorMatrix in="g" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .35 0" result="gl"/>
+  <feMerge><feMergeNode in="s"/><feMergeNode in="gl"/><feMergeNode in="SourceGraphic"/></feMerge>
+ </filter>
+</defs>
+
+<circle cx="352" cy="394" r="322" fill="#000" opacity=".7" filter="url(#ringF)"/>
+<circle cx="352" cy="388" r="318" fill="url(#disc)"/>
+<g clip-path="url(#clipDisc)">
+ <ellipse cx="352" cy="330" rx="230" ry="210" fill="url(#glow)"/>
+ <rect x="34" y="70" width="636" height="636" fill="url(#sheen)"/>
+</g>
+<g filter="url(#ringF)">
+ <circle cx="352" cy="388" r="318" fill="none" stroke="url(#ringGold)" stroke-width="3.4"/>
+ <circle cx="352" cy="388" r="307" fill="none" stroke="url(#ringGold)" stroke-width=".9" opacity=".55"/>
+</g>
+<g filter="url(#emboss)" fill="url(#gold)"><g transform="translate(352 392) scale(1.42) translate(-346 -324)"><path transform="translate(210.5,172)" fill-rule="evenodd" d="M108.88,227.75 L107.88,230.25 L111.62,253.88 L134.12,294.50 L136.38,296.50 L158.62,259.75 L161.88,246.00 L163.75,229.62 L160.25,227.88 L148.88,236.62 L138.62,257.75 L136.00,259.50 L132.38,255.00 L124.38,238.75 L116.00,231.25Z M110.62,204.62 L110.38,212.88 L114.12,217.75 L136.00,228.75 L158.62,217.88 L162.88,213.12 L163.25,206.50 L161.62,203.25 L144.50,196.12 L136.88,194.25 L127.50,196.25Z M86.50,185.88 L84.12,187.88 L83.38,247.12 L91.25,260.38 L106.38,279.25 L107.12,277.50 L101.62,247.62 L96.50,203.75 L88.75,188.25Z M184.38,185.75 L181.25,189.75 L175.00,204.12 L171.12,239.88 L164.75,276.62 L165.50,279.25 L167.75,278.50 L189.62,247.75 L188.00,189.50Z M67.50,146.00 L52.12,196.62 L46.00,222.50 L52.12,232.50 L72.62,255.50 L74.62,225.12 L75.88,161.12 L71.75,150.88Z M205.25,145.75 L203.75,147.25 L201.50,146.50 L195.00,159.88 L197.62,249.75 L199.00,257.25 L201.62,255.75 L228.00,223.75 L226.88,215.25Z M210.38,109.88 L207.00,112.12 L208.12,128.25 L234.38,213.25 L236.50,214.88 L252.25,170.88 L253.88,162.50 L223.88,124.50Z M63.12,108.50 L60.25,110.62 L45.00,130.88 L34.00,143.25 L20.00,162.25 L30.38,198.62 L35.50,211.12 L41.50,198.38 L63.12,130.38 L64.62,109.88Z M77.62,73.38 L49.62,84.25 L26.38,95.25 L12.38,146.62 L11.88,153.38 L21.50,143.75 L78.75,78.00 L79.50,76.00Z M192.50,72.88 L192.75,74.38 L190.62,75.25 L191.38,77.12 L258.88,154.50 L259.25,150.25 L261.12,149.50 L261.00,147.12 L257.38,138.62 L248.75,100.75 L244.75,93.00 L195.75,73.25Z M171.88,66.62 L167.25,66.00 L149.38,71.12 L136.12,80.38 L121.88,71.12 L106.62,67.12 L100.62,66.88 L74.62,95.00 L73.50,98.25 L73.12,134.75 L91.00,160.25 L102.12,144.62 L103.50,144.75 L95.12,168.75 L94.25,178.62 L96.75,184.25 L106.12,196.25 L121.25,191.50 L129.62,187.00 L131.75,184.25 L132.25,179.12 L130.62,174.62 L124.12,168.00 L117.38,164.38 L114.00,159.75 L114.25,157.38 L119.00,156.25 L135.75,158.25 L152.62,156.50 L157.50,158.12 L155.50,163.25 L144.38,170.12 L139.12,177.00 L139.38,185.38 L149.75,191.75 L165.50,197.38 L177.25,181.75 L178.00,171.12 L170.88,154.00 L170.00,149.25 L172.38,150.38 L179.00,160.12 L181.62,161.38 L196.75,139.62 L199.12,133.38 L198.88,99.00 L196.50,93.88Z M186.88,107.12 L186.00,109.38 L175.50,117.75 L163.62,120.25 L158.75,130.38 L156.75,130.62 L156.00,119.62 L157.75,113.50 L160.00,110.88 L171.62,105.00 L183.88,105.88Z M84.25,106.88 L100.00,104.12 L112.38,110.62 L115.75,118.62 L114.75,135.00 L113.50,134.62 L110.50,125.12 L107.62,120.62 L95.50,117.50 L84.75,109.12Z M85.25,57.50 L57.88,43.88 L37.75,48.38 L28.25,68.00 L30.38,81.12 L32.12,82.50 L76.00,65.75 L85.25,61.62Z M182.50,59.50 L184.38,61.75 L237.62,82.75 L241.12,82.50 L243.00,79.00 L244.88,71.00 L244.50,66.38 L236.50,49.50 L232.12,46.88 L221.75,43.88 L213.12,43.00Z M217.75,30.75 L207.12,24.62 L198.88,21.62 L192.62,21.62 L177.12,28.25 L171.25,33.00 L156.50,61.12 L158.50,61.62 L169.88,57.62 L218.75,34.12 L216.12,32.25Z M51.62,32.50 L54.25,34.88 L73.38,42.88 L100.25,56.75 L112.38,61.38 L114.50,60.00 L99.25,32.50 L97.00,30.25 L86.12,25.12 L74.75,21.50 L65.00,25.00Z M180.25,8.75 L151.00,12.88 L145.50,14.38 L143.25,16.25 L138.00,32.38 L139.00,62.12 L140.12,66.00 L141.75,65.75 L146.50,60.50 L164.25,36.25 L183.12,13.00Z M89.25,8.12 L87.62,11.38 L113.38,43.62 L127.38,62.75 L130.50,62.12 L132.88,32.62 L128.25,16.75 L124.00,14.12Z"/></g></g>
+</svg>
